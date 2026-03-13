@@ -1,0 +1,242 @@
+[
+{
+"id":1,
+"nombre":"Juan Perez",
+"usuario":"juanp",
+"correo":"juan@email.com",
+"direccion":{
+"calle":"Av Juarez",
+"colonia":"Centro",
+"cp":"32000",
+"geo":{"latitud":"31.739","longitud":"-106.486"}
+}
+},
+{
+"id":2,
+"nombre":"Maria Lopez",
+"usuario":"marial",
+"correo":"maria@email.com",
+"direccion":{
+"calle":"Av Tecnologico",
+"colonia":"Partido Romero",
+"cp":"32030",
+"geo":{"latitud":"31.740","longitud":"-106.480"}
+}
+},
+{
+"id":3,
+"nombre":"Carlos Ramirez",
+"usuario":"carlosr",
+"correo":"carlos@email.com",
+"direccion":{
+"calle":"Av Ejercito",
+"colonia":"Chamizal",
+"cp":"32040",
+"geo":{"latitud":"31.735","longitud":"-106.490"}
+}
+},
+{
+"id":4,
+"nombre":"Ana Torres",
+"usuario":"anatorres",
+"correo":"ana@email.com",
+"direccion":{
+"calle":"Av Paseo",
+"colonia":"Las Misiones",
+"cp":"32530",
+"geo":{"latitud":"31.750","longitud":"-106.430"}
+}
+},
+{
+"id":5,
+"nombre":"Luis Martinez",
+"usuario":"luism",
+"correo":"luis@email.com",
+"direccion":{
+"calle":"Av Gomez Morin",
+"colonia":"Campestre",
+"cp":"32460",
+"geo":{"latitud":"31.760","longitud":"-106.420"}
+}
+},
+{
+"id":6,
+"nombre":"Laura Sanchez",
+"usuario":"lauras",
+"correo":"laura@email.com",
+"direccion":{
+"calle":"Av Zaragoza",
+"colonia":"Zaragoza",
+"cp":"32590",
+"geo":{"latitud":"31.690","longitud":"-106.380"}
+}
+},
+{
+"id":7,
+"nombre":"Pedro Diaz",
+"usuario":"pedrod",
+"correo":"pedro@email.com",
+"direccion":{
+"calle":"Av Manuel Gomez",
+"colonia":"San Lorenzo",
+"cp":"32320",
+"geo":{"latitud":"31.745","longitud":"-106.450"}
+}
+},
+{
+"id":8,
+"nombre":"Sofia Herrera",
+"usuario":"sofia",
+"correo":"sofia@email.com",
+"direccion":{
+"calle":"Av Del Charro",
+"colonia":"Bellavista",
+"cp":"32150",
+"geo":{"latitud":"31.730","longitud":"-106.500"}
+}
+},
+{
+"id":9,
+"nombre":"Miguel Vargas",
+"usuario":"miguelv",
+"correo":"miguel@email.com",
+"direccion":{
+"calle":"Av Sanders",
+"colonia":"Melchor Ocampo",
+"cp":"32300",
+"geo":{"latitud":"31.750","longitud":"-106.470"}
+}
+},
+{
+"id":10,
+"nombre":"Daniel Castro",
+"usuario":"danielc",
+"correo":"daniel@email.com",
+"direccion":{
+"calle":"Av Heroico",
+"colonia":"Centro",
+"cp":"32010",
+"geo":{"latitud":"31.740","longitud":"-106.490"}
+}
+},
+{
+"id":11,
+"nombre":"Rosa Aguilar",
+"usuario":"rosaa",
+"correo":"rosa@email.com",
+"direccion":{
+"calle":"Av Plutarco",
+"colonia":"Infonavit",
+"cp":"32350",
+"geo":{"latitud":"31.760","longitud":"-106.460"}
+}
+},
+{
+"id":12,
+"nombre":"Ricardo Ortiz",
+"usuario":"ricardoo",
+"correo":"ricardo@email.com",
+"direccion":{
+"calle":"Av Insurgentes",
+"colonia":"Revolucion",
+"cp":"32120",
+"geo":{"latitud":"31.725","longitud":"-106.520"}
+}
+},
+{
+"id":13,
+"nombre":"Gabriela Mora",
+"usuario":"gaby",
+"correo":"gaby@email.com",
+"direccion":{
+"calle":"Av Tecnologico",
+"colonia":"Linda Vista",
+"cp":"32310",
+"geo":{"latitud":"31.755","longitud":"-106.455"}
+}
+},
+{
+"id":14,
+"nombre":"Fernando Rios",
+"usuario":"fernando",
+"correo":"fernando@email.com",
+"direccion":{
+"calle":"Av 16 de Septiembre",
+"colonia":"Centro",
+"cp":"32000",
+"geo":{"latitud":"31.735","longitud":"-106.485"}
+}
+},
+{
+"id":15,
+"nombre":"Elena Campos",
+"usuario":"elenac",
+"correo":"elena@email.com",
+"direccion":{
+"calle":"Av Vicente Guerrero",
+"colonia":"Chaveña",
+"cp":"32130",
+"geo":{"latitud":"31.720","longitud":"-106.510"}
+}
+},
+{
+"id":16,
+"nombre":"Oscar Ruiz",
+"usuario":"oscar",
+"correo":"oscar@email.com",
+"direccion":{
+"calle":"Av De las Torres",
+"colonia":"Torres del Sur",
+"cp":"32575",
+"geo":{"latitud":"31.670","longitud":"-106.420"}
+}
+},
+{
+"id":17,
+"nombre":"Paola Vega",
+"usuario":"paola",
+"correo":"paola@email.com",
+"direccion":{
+"calle":"Av Talamas",
+"colonia":"Parajes",
+"cp":"32695",
+"geo":{"latitud":"31.650","longitud":"-106.390"}
+}
+},
+{
+"id":18,
+"nombre":"Jorge Salas",
+"usuario":"jorge",
+"correo":"jorge@email.com",
+"direccion":{
+"calle":"Av Santiago Troncoso",
+"colonia":"Torres",
+"cp":"32583",
+"geo":{"latitud":"31.660","longitud":"-106.400"}
+}
+},
+{
+"id":19,
+"nombre":"Adriana Luna",
+"usuario":"adriana",
+"correo":"adriana@email.com",
+"direccion":{
+"calle":"Av Ramon Rayon",
+"colonia":"Pradera",
+"cp":"32575",
+"geo":{"latitud":"31.680","longitud":"-106.410"}
+}
+},
+{
+"id":20,
+"nombre":"Diego Flores",
+"usuario":"diego",
+"correo":"diego@email.com",
+"direccion":{
+"calle":"Av Yepomera",
+"colonia":"Parajes del Sur",
+"cp":"32696",
+"geo":{"latitud":"31.645","longitud":"-106.395"}
+}
+}
+]

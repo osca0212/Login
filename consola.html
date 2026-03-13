@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Leer JSON</title>
+</head>
+
+<body>
+
+<h2>Revisar consola</h2>
+
+<script>
+
+fetch("clientes.json")
+.then(response => response.json())
+.then(data => {
+
+console.log(data)
+
+})
+
+.catch(error => console.log(error))
+
+</script>
+
+</body>
+</html>
